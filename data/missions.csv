@@ -1,0 +1,5 @@
+mission_id,location,skill_required,assigned_pilot,assigned_drone,start_time,end_time,status,lat,lon
+M001,Bangalore,surveillance,Rahul,DR001,2026-03-12 09:00,2026-03-12 11:00,Active,12.9716,77.5946
+M002,Chennai,mapping,Arjun,DR002,2026-03-12 10:00,2026-03-12 12:00,Active,13.0827,80.2707
+M003,Mumbai,delivery,Vikram,DR004,2026-03-12 10:30,2026-03-12 12:30,Pending,19.0760,72.8777
+M004,Hyderabad,surveillance,Anita,DR003,2026-03-12 13:00,2026-03-12 15:00,Active,17.3850,78.4867

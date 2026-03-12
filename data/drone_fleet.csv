@@ -1,0 +1,5 @@
+drone_id,type,location,battery,status
+DR001,Surveillance,Bangalore,80,Available
+DR002,Delivery,Chennai,65,Available
+DR003,Mapping,Hyderabad,40,Unavailable
+DR004,Surveillance,Bangalore,90,Available
