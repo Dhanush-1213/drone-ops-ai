@@ -17,14 +17,14 @@
  
 | Module | Description |
 |---|---|
-| 🤖 **AI Assistant** | Natural-language command interface to query pilots, drones, and missions |
-| 🚁 **Fleet Monitor** | Real-time drone status panel with battery level and availability tracking |
-| 📋 **Mission Management** | Create and assign missions with automatic pilot and drone matching |
-| ⚠️ **Conflict Detection** | Detects double-booked pilots and drones across overlapping mission windows |
-| 📊 **Analytics Dashboard** | Visual breakdown of missions by location and pilot experience |
-| 🚨 **Alert System** | Instant warnings for low battery drones and scheduling conflicts |
-| 🛰️ **Live Tracking** | Simulated real-time drone map with auto-refresh every 4 seconds |
-| 🌙 **Dark Command Center UI** | Professional control-center aesthetic built with custom Streamlit CSS |
+|  **AI Assistant** | Natural-language command interface to query pilots, drones, and missions |
+|  **Fleet Monitor** | Real-time drone status panel with battery level and availability tracking |
+|  **Mission Management** | Create and assign missions with automatic pilot and drone matching |
+|  **Conflict Detection** | Detects double-booked pilots and drones across overlapping mission windows |
+|  **Analytics Dashboard** | Visual breakdown of missions by location and pilot experience |
+|  **Alert System** | Instant warnings for low battery drones and scheduling conflicts |
+|  **Live Tracking** | Simulated real-time drone map with auto-refresh every 4 seconds |
+|  **Dark Command Center UI** | Professional control-center aesthetic built with custom Streamlit CSS |
  
 ---
  
